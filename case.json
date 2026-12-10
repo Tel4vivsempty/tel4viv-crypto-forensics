@@ -1,0 +1,21 @@
+{
+  "schema": "tel4viv.crypto.case.v1",
+  "case": "AC-SOL-001",
+  "pool_id": "solana_BmMjESFvGycXAwz5W5kJidJC8Krc43Cg8rqFFj16dUCH",
+  "source": "GeckoTerminal",
+  "before": {
+    "observed_at": "2026-12-10T11:25:57.934791+00:00",
+    "original_sha256": "953cb72b05a17e32db92e9da642ef254320e625a972e73c984530d855a93ef5c",
+    "price_usd": "0.00161441276148067740225874742106459819442992251027895832362583376",
+    "liquidity_usd": "24190.4288335406"
+  },
+  "after": {
+    "observed_at": "2026-12-10T11:34:39.718647+00:00",
+    "original_sha256": "edd8a11bb80b881db41f4374692407de603e7d10989f84d1e0e5553568dbd66a",
+    "price_usd": "0.00000134267975507203945574335361606702941218590613730465220304183012",
+    "liquidity_usd": "0.001209989295"
+  },
+  "fraud_confirmed": false,
+  "independent_validation": false,
+  "automatic_action": false
+}
