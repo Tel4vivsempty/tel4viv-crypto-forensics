@@ -35,3 +35,37 @@ financial execution are included.
 
 Developed within the TEL4VIV / MEDUSA
 research ecosystem.
+
+---
+
+# KRYPTOS v0.2.0
+
+## TEL4VIVsempty
+
+Motor especializado en evidencia financiera.
+
+- Aritmetica racional exacta.
+- Verificacion SHA-256 previa al analisis.
+- Validacion cronologica.
+- Deteccion de anomalias financieras.
+- Evaluacion de suficiencia de evidencia.
+- Revision humana obligatoria.
+
+## Ejecucion
+
+python kryptos.py --help
+
+## Pruebas
+
+python -m unittest -v
+
+## Motor central
+
+https://github.com/Tel4vivsempty/medusa-forensic-engine
+
+Las anomalias no demuestran fraude.
+No se ejecutan operaciones financieras.
+No se publican expedientes privados.
+
+Los datos informan.
+La evidencia demuestra.
